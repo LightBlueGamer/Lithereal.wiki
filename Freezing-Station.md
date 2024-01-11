@@ -1,3 +1,4 @@
-The Freezing Station is a block which allows you to freeze items into something else. This process is done by using ice + the item you wish to freeze, for example you get Frozen Litherite by combining 1 ice and 1 litherite. The block also requires a source block beneath it which can be either packed ice or a frozen litherite block, see image below for reference. The speed of which the Freezing Station processes depends on what source block you are using, Frozen Litherite is twice as fast as Packed Ice is.
-
-![image](https://github.com/LightBlueGamer/Lithereal/assets/69762409/1cae02b8-8f30-41d1-9f6d-26b840e572ae)
+# Freezing Station
+![image](https://github.com/LightBlueGamer/Lithereal/assets/69762409/c5727ff0-e6c1-4828-a2e0-a6f7addf01c9)
+The Freezing Station is the crafting station used to make Frozen Litherite, it requires a block cooling it down from beneath like packed ice or a block of Frozen Litherite.
+![image](https://github.com/LightBlueGamer/Lithereal/assets/69762409/3a87568f-fb7e-4987-8b66-b690caf4c023)
